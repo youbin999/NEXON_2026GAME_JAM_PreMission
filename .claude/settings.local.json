@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import uuid; print\\(uuid.uuid4\\(\\).hex\\); print\\(uuid.uuid4\\(\\).hex\\)\")",
+      "Bash(powershell -NoProfile -Command \"[guid]::NewGuid\\(\\).ToString\\('N'\\); [guid]::NewGuid\\(\\).ToString\\('N'\\)\")",
+      "Bash(python -c \"import uuid; print\\(uuid.uuid4\\(\\).hex\\)\")",
+      "Bash(powershell -NoProfile -Command \"[guid]::NewGuid\\(\\).ToString\\('N'\\)\")",
+      "Bash(echo \"=== Fonts dir ===\"; ls -la \"Assets/Fonts/\" 2>/dev/null; echo \"=== ttf/otf ===\"; ls Assets/*.otf Assets/*.ttf 2>/dev/null; echo \"=== memory note ===\"; cat \"/c/Users/USER/.claude/projects/C--Users-USER-Desktop-build-GAMEJAM-NEXON/memory/korean-tmp-font.md\" 2>/dev/null)",
+      "Bash(grep -rhno \"m_fontAsset: {fileID: [0-9-]*, guid: [a-f0-9]*\" Assets/Prefabs/)",
+      "Bash(sort -t' ' -k2)",
+      "Bash(uniq -c -f1)",
+      "Bash(grep -n \"^--- \\\\|MonoBehaviour\\\\|m_Name: DungGeunMo SDF$\" \"Assets/Fonts/DungGeunMo SDF.asset\")",
+      "Bash(grep -viE \"m_Name: $\")",
+      "Bash(awk 'NR>=186 && NR<=272 && /Transform:/{f=1} f{print NR\": \"$0} f&&/m_LocalScale/{exit}' \"Assets/Scenes/!shelter.unity\")",
+      "Bash(awk '/&954275093$/{f=1} f{print NR\": \"$0} f&&/m_LocalScale/{exit}' \"Assets/Scenes/!shelter.unity\")",
+      "Bash(git ls-tree *)",
+      "Bash(git add *)"
+    ]
+  }
+}
